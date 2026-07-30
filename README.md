@@ -1,19 +1,29 @@
 # ***🏴‍☠️ Antarctic: First Open-Source UEFI Bootkit for Linux***
 
+
+
+![First Ever Public Linux UEFI Bootkit](https://img.shields.io/badge/🔥%20First%20Ever%20Public-Linux%20UEFI%20Bootkit-critical?style=for-the-badge&logo=linux)
+
+
+
 <p align="center">
-	<img src="Images/Logos/Antarctic_Penguin.png">
+	<img src="Images/Logos/Antarctic_Is_Here_0.png">
 </p>
+
+
 
 <p align="center">
 	<i>
-		This is the official repository for Antarctic, the first Open-Source UEFI Bootkit for Linux, which will be publicly released in 2026. It follows our presentation at DEF CON 33, where we unveiled Abyss, one of the very few Windows UEFI Bootkits ever shared with source code. Antarctic extends that research into the Linux world, preparing the ground for the first public disclosure of techniques that, until now, have only existed in nation-state operations and academic research.
+		This is the official repository for Antarctic, the first Open-Source UEFI Bootkit for Linux, which will be publicly released in 2026. It follows our presentation at DEF CON 33, where we unveiled Abyss, one of the very few Windows UEFI Bootkits ever shared with source code. Antarctic extends that research into the Linux world, preparing the ground for the first public disclosure of techniques that, until now, have only existed in nation-state operations.
 	</i>
 </p>
 
 
+
 ---
 ---
 ---
+
 
 
 ## ***📑 Table of Contents***
@@ -24,9 +34,11 @@
 </ul>
 
 
+
 ---
 ---
 ---
+
 
 
 <div id='release'/>
@@ -40,9 +52,11 @@ Antarctic is planned to be publicly released between 2025 and 2026. This reposit
 </p>
 
 
+
 ---
 ---
 ---
+
 
 
 <div id='contact'/>
