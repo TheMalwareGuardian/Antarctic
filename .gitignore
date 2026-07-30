@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# New Cybersecurity Conferences
+Cybersecurity Conferences/In The Future
+
+# Speaker Notes
+Cybersecurity Conferences/Notes
