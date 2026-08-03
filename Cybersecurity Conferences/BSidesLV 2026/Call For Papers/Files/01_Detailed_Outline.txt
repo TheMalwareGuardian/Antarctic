@@ -1,0 +1,104 @@
+## Presentation Outline
+
+1. Firmware as the Root of Trust
+
+We begin by explaining the security model of modern platforms and why UEFI firmware represents the root of trust for the entire system. Secure Boot, signed bootloaders, and kernel protections assume that firmware cannot be modified once the platform is configured, but real-world incidents have shown that this assumption is often incorrect.
+
+Topics covered:
+- UEFI firmware as first code executed on the platform.
+- Secure Boot and signed bootloaders.
+- Kernel protections and lockdown mechanisms.
+- Why firmware compromise bypasses OS security.
+
+We also describe the goal of this talk and the material that will be shared, including debugging workflows, exploitation techniques, and practical resources for firmware vulnerability research.
+
+
+2. Windows & Linux Internals (Boot Chains)
+
+To understand firmware exploitation, we walk through the real boot process of modern systems.
+
+Topics covered:
+- UEFI execution flow.
+- Linux boot chain internals.
+- Windows boot chain internals.
+- Runtime services and EFI variables.
+
+
+3. When the Trust Model Fails
+
+We review real-world failures that allowed attackers to execute code before the operating system loads.
+
+Topics covered:
+- Bootloader vulnerabilities.
+- Vulnerabilities in third-party EFI applications.
+- Leaked signing keys and supply-chain failures.
+- Revocation list limitations.
+
+This section shows why firmware exploitation remains possible even on fully patched systems.
+
+
+4. Building a Firmware Research Environment
+
+Firmware debugging is poorly documented and requires a custom research workflow.
+
+Topics covered:
+- Using OVMF / QEMU for firmware debugging.
+- Reverse engineering EFI binaries.
+- Inspecting firmware and boot components.
+
+Demo: Debugging of a vulnerable EFI binary.
+
+
+5. Discovering Vulnerabilities in Boot Components
+
+With the research environment in place, we analyze real vulnerabilities affecting bootloaders, EFI applications, and trusted boot components. By studying real CVEs, we show how flaws in signed binaries can lead to useful exploitation primitives.
+
+Topics covered:
+- Analysis of recent CVEs affecting the boot chain.
+- Vulnerable custom PE loaders used during boot.
+- Pointer corruption and memory overwrite conditions.
+- Execution of signed but vulnerable binaries.
+
+Demo: Reversing a vulnerable EFI / PE loader to identify the vulnerability and extract a usable exploitation primitive.
+
+
+6. Exploitation Techniques for Firmware Attacks
+
+Finding a vulnerability is not enough. Exploitation must work while Secure Boot and kernel protections remain active.
+
+Topics covered:
+- Executing code before OS startup.
+- Runtime service hooks.
+- Pointer corruption in firmware structures.
+- Variable shadowing and NVRAM abuse.
+- Kernel patching during early initialization.
+
+Demo: Using a corruption primitive to modify boot-time data structures and bypass security checks.
+
+
+7. Full Attack Chain: From Vulnerability to Bypass to Bootkit Installation
+
+In the final part of the talk, we demonstrate a complete attack chain showing how modern platforms can still be compromised during boot, even when fully patched and running with Secure Boot enabled.
+
+Topics covered:
+- Abusing vulnerabilities in signed third-party boot components.
+- Exploiting trusted binaries during the boot process.
+- Bypassing Secure Boot and boot-time protections.
+- Modifying the boot flow before the OS is loaded.
+- Patching the operating system kernel during early initialization.
+- Achieving code execution on fully patched Windows and Linux systems.
+- Installing persistent boot-level malware.
+
+Demo: Full attack chain on fully updated Windows and Linux systems, using a signed vulnerable component to bypass protections and patch the kernel before the operating system starts.
+
+
+8. Conclusions & Takeaways
+
+Key takeaways:
+- Firmware remains a realistic attack surface.
+- Boot-level exploitation bypasses most defenses.
+- Public documentation on firmware exploitation is limited.
+- Reliable exploitation requires specific debugging workflows.
+- Understanding UEFI internals is critical for modern security research.
+
+Attendees will leave with practical knowledge, tools, and techniques to reproduce firmware attacks in a controlled lab environment.

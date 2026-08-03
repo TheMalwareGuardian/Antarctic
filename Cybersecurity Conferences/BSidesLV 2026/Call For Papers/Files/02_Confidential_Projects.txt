@@ -1,0 +1,76 @@
+Hi Review Board,
+
+I wanted to use this space to give you some context that the CFP form does not really allow for. So here it is.
+
+This research has been in progress for a long time. Not the kind of "in progress" that means the hard work is still ahead, everything is already done and sitting in private repositories waiting for the right stage to release it. More than 15 projects are directly tied to this talk, and a significant portion of that material covers territory that is rarely documented publicly.
+
+The decision to hold everything back until the talk is deliberate. The intention has always been to release this as a single body of work at a top-tier venue, so the audience sees the full picture rather than scattered pieces.
+
+Here is what is already finished:
+
+
+- Firmware exploitation paper
+	(https://github.com/TheMalwareGuardian/Paper-UEFI-Bootchain-Exploitation-Windows-Linux)
+	A full technical paper covering the firmware attack surface, boot processes on Windows and Linux, Secure Boot bypass techniques, exploitable vulnerabilities, and practical methods for compromising the boot chain through vulnerable UEFI binaries and custom malware.
+
+
+- UEFI vulnerability research repository
+	(https://github.com/TheMalwareGuardian/UEFI-Vulnerability-Research-and-Exploit-Development)
+	The central repository for this research. Real firmware vulnerabilities collected, reproduced, and weaponized for use in lab environments, red team exercises, and APT attack simulations.
+
+
+- Curated resources for firmware vulnerability research
+	(https://github.com/TheMalwareGuardian/Awesome-Bring-Your-Own-Vulnerable-UEFI-Application)
+	A large reference collection built during the research process, blogs, papers, writeups, videos, source code, and technical notes on firmware attacks and UEFI vulnerabilities.
+
+
+- UEFI debugging documentation and tooling
+	(https://github.com/TheMalwareGuardian/Debugging-UEFI-Applications-for-Vulnerability-Research-and-Malware-Analysis)
+	Documentation and a custom tool for debugging UEFI modules during vulnerability research and malware analysis.
+
+
+- Firmware exploitation lab environments
+	https://github.com/TheMalwareGuardian/QEMU-UEFI-Research-Environment
+	Scripts and documentation for setting up reproducible environments to practice UEFI exploitation, Secure Boot bypass, and boot-level attacks on both Windows and Linux systems.
+
+
+- Vulnerability case studies
+	(https://github.com/TheMalwareGuardian/CVE-2026-XXXX)
+	(https://github.com/TheMalwareGuardian/CVE-2025-XXXX)
+	(https://github.com/TheMalwareGuardian/CVE-2025-XXXX)
+	(https://github.com/TheMalwareGuardian/CVE-2024-XXXX)
+	Full documentation of the vulnerability, exploitation notes, the original vulnerable binary where available, a custom vulnerable application replicating the flaw, and working exploit code. Four case studies are finished. More will be added as the research continues.
+
+
+- Exploitation technique 1 "Memory and pointer corruption"
+	(https://github.com/TheMalwareGuardian/Exploitation-Technique-UEFI-xxxx)
+	A memory and pointer corruption technique used to bypass Secure Boot protections (technical writeup, exploit code, and PoC source code).
+
+
+- Exploitation technique 2 "NVRAM variable abuse"
+	(https://github.com/TheMalwareGuardian/Exploitation-Technique-UEFI-xxxx)
+	A UEFI flaw involving NVRAM variables that can be abused to compromise the boot process (technical writeup, exploit code, and PoC source code).
+
+
+- Exploitation technique 3 "Linux kernel lockdown bypass"
+	(https://github.com/TheMalwareGuardian/Exploitation-Technique-UEFI-xxxx)
+	A technique to disable Linux kernel lockdown (technical writeup, exploit code, and PoC source code).
+
+
+- Exploitation technique 4 "Early-boot OS manipulation"
+	(https://github.com/TheMalwareGuardian/Exploitation-Technique-UEFI-xxxx)
+	An early-boot manipulation technique affecting OS initialization before the kernel takes full control (technical writeup, exploit code, and PoC source code).
+
+
+- Custom vulnerable UEFI application
+	(https://github.com/TheMalwareGuardian/Vulnerable-UEFI-Application-for-CVE-Exploitation)
+	A small vulnerable application built for practicing exploitation, alongside the vulnerable programs bundled with each CVE case study.
+
+
+- UEFI malware and boot-level proof-of-concept frameworks
+	(https://github.com/TheMalwareGuardian/CONFIDENTIAL)
+	(https://github.com/TheMalwareGuardian/CONFIDENTIAL)
+	Proof-of-concept UEFI malware designed for use after exploiting the vulnerabilities and techniques described above, modifying boot flow and altering the behavior of both the Windows and Linux boot process and kernel initialization.
+
+
+There are still several months before the conference. That time will go toward refining the material, expanding the technique coverage, and building the final demonstrations.
