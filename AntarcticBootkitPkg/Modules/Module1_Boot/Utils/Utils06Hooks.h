@@ -187,8 +187,8 @@ INTN
 );
 */
 
-extern VOID* Global_UtilsHooks_OriginalPointer_Vmlinux_ModVerifySig;
-extern UINT8 Global_UtilsHooks_BackupBytes_Vmlinux_ModVerifySig[sizeof(Global_UtilsHooks_FauxCallHookTemplate)];
+extern VOID* Global_UtilsHooks_OriginalPointer_Vmlinux_ModuleSigCheck;
+extern UINT8 Global_UtilsHooks_BackupBytes_Vmlinux_ModuleSigCheck[sizeof(Global_UtilsHooks_FauxCallHookTemplate)];
 
 
 

@@ -48,10 +48,10 @@ VOID* Global_UtilsHooks_OriginalPointer_Vmlinuz_Unzstd = NULL;
 UINT8 Global_UtilsHooks_BackupBytes_Vmlinuz_Unzstd[sizeof(Global_UtilsHooks_FauxCallHookTemplate)] = {0};
 VOID* Global_UtilsHooks_HookAddress_Vmlinuz_Unzstd = NULL;
 
-// vmlinux (kernel) -> mod_verify_sig()
-VOID* Global_UtilsHooks_OriginalPointer_Vmlinux_ModVerifySig = NULL;
-UINT8 Global_UtilsHooks_BackupBytes_Vmlinux_ModVerifySig[sizeof(Global_UtilsHooks_FauxCallHookTemplate)];
-VOID* Global_UtilsHooks_HookAddress_Vmlinux_ModVerifySig;
+// vmlinux (kernel) -> module_sig_check()
+VOID* Global_UtilsHooks_OriginalPointer_Vmlinux_ModuleSigCheck = NULL;
+UINT8 Global_UtilsHooks_BackupBytes_Vmlinux_ModuleSigCheck[sizeof(Global_UtilsHooks_FauxCallHookTemplate)];
+VOID* Global_UtilsHooks_HookAddress_Vmlinux_ModuleSigCheck;
 
 
 
