@@ -102,20 +102,20 @@ log_section "Checking Secure Boot and Kernel Lockdown"
 SB_STATUS=$(mokutil --sb-state 2>/dev/null || echo "unknown")
 
 if echo "$SB_STATUS" | grep -qi "enabled"; then
-    log_warn "Secure Boot is ENABLED"
-    log_warn "This script registers the module for boot-time autoload, run the second script afterwards to deploy the Antarctic bootkit. On the next reboot, Antarctic will patch module_sig_check in-memory before the kernel loads the module, allowing it to load without a valid signature."
+	log_warn "Secure Boot is ENABLED"
+	log_warn "This script registers the module for boot-time autoload, run the second script afterwards to deploy the Antarctic bootkit. On the next reboot, Antarctic will patch module_sig_check in-memory before the kernel loads the module, allowing it to load without a valid signature."
 else
-    log_info "Secure Boot is DISABLED or not enforced"
+	log_info "Secure Boot is DISABLED or not enforced"
 fi
 
 LOCKDOWN_PATH="/sys/kernel/security/lockdown"
 
 if [[ -f "$LOCKDOWN_PATH" ]]; then
-    LOCKDOWN_STATUS=$(cat "$LOCKDOWN_PATH")
-    log_warn "Kernel Lockdown is active ($LOCKDOWN_STATUS)"
-    log_warn "Antarctic will patch module_sig_check at the next boot to bypass this."
+	LOCKDOWN_STATUS=$(cat "$LOCKDOWN_PATH")
+	log_warn "Kernel Lockdown is active ($LOCKDOWN_STATUS)"
+	log_warn "Antarctic will patch module_sig_check at the next boot to bypass this."
 else
-    log_info "Kernel Lockdown not active"
+	log_info "Kernel Lockdown not active"
 fi
 
 
