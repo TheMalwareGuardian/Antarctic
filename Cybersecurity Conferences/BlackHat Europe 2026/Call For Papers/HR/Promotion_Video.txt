@@ -1,0 +1,15 @@
+Hey everyone, I'm Alejandro, a security researcher known as TheMalwareGuardian.
+
+I just wanted to let you know that this December I'll be at Black Hat Europe, presenting some of the research I've been working on this year in a talk I've called "Breaking Linux Boot Trust: A UEFI Bootkit Across Shim, GRUB, and the Linux Kernel."
+
+If you've been following my work, you probably know that I've spent the last few years deep in UEFI and low-level security, from Secure Boot bypasses to developing modern bootkits and rootkits.
+
+And this time, what I wanted to do was release a full UEFI bootkit framework to compromise the boot process and the kernel of Linux - because there was simply no public information on how to do it.
+
+So in this session, I'm going to give you the malware - this complete UEFI bootkit targeting Linux - the vulnerable binaries and the exploitation techniques to install it, multiple kernel rootkits, and other resources to help you develop it.
+
+So if you want to learn how to compromise the entire Linux boot chain, from UEFI firmware through Shim and GRUB, all the way into the Linux kernel, even with Secure Boot enabled, this is the talk for you.
+
+I hope to see you all at Black Hat Europe in London.
+
+See you guys!
